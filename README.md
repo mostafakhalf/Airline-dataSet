@@ -103,7 +103,6 @@ A Column Chart was created to compare the total flight price for each airline.
 
 The analysis shows that **Vistara** has the highest total price, followed by **Air India**, while the remaining airlines have lower total values.
 
-![Total Price by Airline](excel-analysis-part1.png)
 
 ---
 
